@@ -7,12 +7,12 @@
   "linter": "QDJVM",
   "attributes": {
     "deviceId": "200820300000000-beff-b97d-1142-74f9c0f3468c",
-    "jobUrl": "https://github.com/cvette/intellij-neos/actions/runs/47437424660",
+    "jobUrl": "https://github.com/cvette/intellij-neos/actions/runs/50913422119",
     "vcs": {
       "sarifIdea": {
         "repositoryUri": "https://github.com/cvette/intellij-neos.git",
-        "revisionId": "f6a5579c9c3afeb58cdfadbecf78f5a08365dc40",
-        "branch": "dependabot/github_actions/JetBrains/qodana-action-2026.3.2"
+        "revisionId": "2dc65cef64db251629f6d8fb20fe721ef2e29e20",
+        "branch": "dependabot/github_actions/JetBrains/qodana-action-2026.3.4"
       }
     },
     "repoUrl": "https://github.com/cvette/intellij-neos.git"
